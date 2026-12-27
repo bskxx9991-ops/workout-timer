@@ -1,0 +1,19 @@
+{
+  "name": "세트 기록 & 타이머",
+  "short_name": "세트 타이머",
+  "description": "1~10세트 기록, 턱걸이·푸쉬업 루틴 목표 표시 및 오프라인 휴식 타이머",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0d12",
+  "theme_color": "#0b0d12",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
