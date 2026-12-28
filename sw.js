@@ -1,4 +1,4 @@
-const CACHE_NAME = "workout-timer-pwa-v1";
+const CACHE_NAME = "workout-timer-pwa-v4";
 const PRECACHE_ASSETS = [
   "./",
   "./index.html",
@@ -9,7 +9,13 @@ const PRECACHE_ASSETS = [
 self.addEventListener("install", (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME)
-      .then((cache) => cache.addAll(PRECACHE_ASSETS))
+      .then((cache) =>
+        Promise.all(
+          PRECACHE_ASSETS.map((url) =>
+            cache.add(new Request(url, { cache: "reload" }))
+          )
+        )
+      )
       .then(() => self.skipWaiting())
   );
 });
